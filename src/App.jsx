@@ -13,7 +13,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Trinh Tran Dang Nhat</h1>
+          <h1>Hello React</h1>
           <p>
             Edit <code>Class: CD25CT5</code> Learning Web application and save to test <code>HMR</code>
           </p>
